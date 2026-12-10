@@ -1,0 +1,13 @@
+out/
+results/
+jobs/
+*.json
+*.pt
+*.npz
+*.npy
+*.png
+*.pdf
+figures/
+paper/
+__pycache__/
+data/

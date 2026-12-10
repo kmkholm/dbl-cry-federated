@@ -1,0 +1,6 @@
+numpy
+scipy
+torch
+librosa
+scikit-learn>=1.0
+joblib
